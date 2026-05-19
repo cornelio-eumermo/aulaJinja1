@@ -5,12 +5,7 @@
 {% block content %}
 
 {% for aluno in alunos %}
-<p>{{ aluno.nome }}</p>
-{% endfor %}
-
-
-{% for aluno in alunos %}
-<p>{{ loop.index }} - {{ aluno.nome }}</p>
+<p>{{ loop.index }} - {{ aluno.nome }} - {{aluno.idade}}</p>
 {% endfor %}
 
 
